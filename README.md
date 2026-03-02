@@ -26,6 +26,9 @@ Abra http://localhost:8000 no navegador.
 
 Ou use a extensão Live Server do VS Code para abrir o diretório como servidor local.
 
+## Créditos
+- As imagens utilizadas neste projeto são fornecidas pelo [Freepik](www.freepik.com).
+  
 ## Demonstração
 [https://tadeujeronimo.github.io/atv2-mw-dfer-it](https://tadeujeronimo.github.io/atv2-mw-dfer-it/)
 
